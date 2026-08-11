@@ -1,11 +1,11 @@
-# 🚀 Full Stack Developer | JavaScript Specialist
+# 🚀 Ingeniero de IA & Automatización | Full Stack Developer
 
 <!-- Banner local: coloca la imagen adjunta en assets/banner-github.png -->
 <p align="center">
   <img src="assets/banner-github.png" alt="Jorge Sierra - Developer Frontend y Backend" style="max-width:100%;height:auto;" />
 </p>
 
-Desarrollador Full Stack enfocado en soluciones eficientes y directas al grano. Especializado en **JavaScript** y el stack tradicional que realmente funciona: **PHP, MySQL y Laravel**. Mi experiencia comenzó con WordPress y Drupal, evolucionando hacia aplicaciones robustas y escalables con tecnologías comprobadas.
+Ingeniero de software con más de 5 años construyendo sistemas backend escalables y soluciones de automatización con IA. Mi carrera empezó automatizando procesos, y ahí entendí el verdadero poder del software: la capacidad de escalar el impacto. Me especializo en transformar sistemas frágiles y desorganizados en arquitecturas modernas y resilientes, y en diseñar flujos con IA que generan valor de negocio medible — con **Python, Node.js, n8n y LangChain** como stack principal, sin dejar atrás **PHP, Laravel y MySQL** para los proyectos que lo requieren.
 
 ---
 
@@ -107,13 +107,13 @@ Desarrollador Full Stack enfocado en soluciones eficientes y directas al grano. 
 
 ## 🛠️ Filosofía de Desarrollo
 
-> **Directo al grano, sin vueltas ni adornos**
+> **Transformar la complejidad en sistemas simples que escalan**
 
-- ✅ Código limpio y eficiente
-- ✅ Buenas prácticas y patrones de diseño
-- ✅ Soluciones probadas y confiables
-- ✅ Enfoque en la seguridad y rendimiento
-- ✅ Stack tradicional que funciona
+- ✅ Automatización antes que trabajo manual repetitivo
+- ✅ IA aplicada a resolver problemas de negocio reales, no como moda
+- ✅ Código limpio y mantenible, con foco en arquitectura
+- ✅ Soluciones probadas y confiables, sin sobre-ingeniería
+- ✅ El stack correcto para cada problema, no el stack de moda
 
 ---
 
@@ -137,7 +137,7 @@ Desarrollador Full Stack enfocado en soluciones eficientes y directas al grano. 
 ---
 
 <p align="center">
-  <i>⚡ "Lo tradicional y comprobado es lo que realmente funciona" ⚡</i>
+  <i>⚡ "Escalar el impacto, no solo el código" ⚡</i>
 </p>
 
 <p align="center">
