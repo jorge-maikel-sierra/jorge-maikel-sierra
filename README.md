@@ -41,6 +41,21 @@ Desarrollador Full Stack enfocado en soluciones eficientes y directas al grano. 
 
 ---
 
+## 🚀 Proyectos Destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| **[horebs-app](https://github.com/jorge-maikel-sierra/horebs-app)** — [demo](https://horebs-web.vercel.app) | Sitio full-stack de la Pizzería Horebs: API + Web + base de datos | NestJS · Next.js · Supabase · TypeScript |
+| **[netplan](https://github.com/jorge-maikel-sierra/netplan)** — [demo](https://netplan.vercel.app) | SaaS para planificar infraestructura de redes con algoritmos de árbol de expansión mínima, visualizado en mapa interactivo | React · FastAPI · Python · Supabase |
+| **[ai-support-automation-platform](https://github.com/jorge-maikel-sierra/ai-support-automation-platform)** | Plataforma de automatización de soporte al cliente con IA: clasificación de tickets, generación de respuestas y flujos automáticos | AI · Automation · LLM |
+| **[superlikers-ai-automation-challenge](https://github.com/jorge-maikel-sierra/superlikers-ai-automation-challenge)** | Chatbot de WhatsApp que lee tickets de compra con GPT-4o Vision y otorga puntos automáticamente | n8n · OpenAI · WhatsApp API |
+| **[factura-justa-api](https://github.com/jorge-maikel-sierra/factura-justa-api)** | API de facturación con autenticación por tokens, CI/CD y despliegue continuo en Fly.io | AdonisJS · TypeScript · MySQL |
+| **[gestion-de-inventarios](https://github.com/jorge-maikel-sierra/gestion-de-inventarios)** | MusicStore Pro: sistema de gestión de inventario para una tienda de instrumentos musicales | Node.js · Express · PostgreSQL |
+| **[messaging-app](https://github.com/jorge-maikel-sierra/messaging-app)** | Aplicación de mensajería en tiempo real full-stack | Node.js · Express · Prisma · PostgreSQL |
+| **[veterinaria](https://github.com/jorge-maikel-sierra/veterinaria)** | API REST para el backend de una clínica veterinaria | Laravel 11 · PHP |
+
+---
+
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
