@@ -14,14 +14,31 @@ Desarrollador Full Stack enfocado en soluciones eficientes y directas al grano. 
 ### Frontend
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Backend
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+
+### IA & Automatización
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
+
+### Bases de Datos
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### CMS & Tools
 
@@ -33,9 +50,12 @@ Desarrollador Full Stack enfocado en soluciones eficientes y directas al grano. 
 
 ## 🎯 Especialización
 
-- **JavaScript**: Desarrollo de aplicaciones interactivas y dinámicas
+- **JavaScript & TypeScript**: Desarrollo de aplicaciones interactivas y APIs REST escalables
+- **Node.js & NestJS**: Backends robustos con arquitectura modular
+- **Python**: APIs y servicios con FastAPI y Django
+- **IA & Automatización**: Diseño de flujos con n8n y agentes basados en LangChain/LangGraph para reemplazar procesos manuales por sistemas inteligentes
 - **PHP & Laravel**: Construcción de backends robustos y seguros
-- **MySQL**: Diseño y optimización de bases de datos
+- **MySQL & PostgreSQL**: Diseño y optimización de bases de datos
 - **CMS**: Experiencia sólida en WordPress y Drupal
 - **Full Stack**: Soluciones completas de principio a fin
 
@@ -70,15 +90,16 @@ Desarrollador Full Stack enfocado en soluciones eficientes y directas al grano. 
 
 <div align="center">
 
-**JavaScript** • **PHP** • **Laravel** • **MySQL** • **HTML5** • **CSS3** • **WordPress** • **Drupal** • **Git**
+**JavaScript** • **TypeScript** • **Python** • **Node.js** • **NestJS** • **Django** • **FastAPI** • **PHP** • **Laravel** • **MySQL** • **PostgreSQL** • **HTML5** • **CSS3** • **n8n** • **LangChain** • **WordPress** • **Drupal** • **Git**
 
 </div>
 
 ### 💻 Stack Principal
 
-- **Frontend**: JavaScript, HTML5, CSS3
-- **Backend**: PHP, Laravel
-- **Bases de Datos**: MySQL
+- **Frontend**: JavaScript, TypeScript, React, HTML5, CSS3
+- **Backend**: Node.js, NestJS, Python, Django, FastAPI, PHP, Laravel
+- **IA & Automatización**: n8n, LangChain, LangGraph
+- **Bases de Datos**: MySQL, PostgreSQL
 - **CMS**: WordPress, Drupal
 - **Control de Versiones**: Git
 
