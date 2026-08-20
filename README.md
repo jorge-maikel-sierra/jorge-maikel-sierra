@@ -1,4 +1,4 @@
-# 🚀 Ingeniero de IA & Automatización | Full Stack Developer
+# 🚀 AI Engineer & Automation | Fullstack with React & Python
 
 <p align="center">
   <img src="assets/banner-github.svg" alt="Jorge Sierra - Ingeniero de IA & Automatización, Full Stack Developer" style="max-width:100%;height:auto;" />
