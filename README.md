@@ -1,4 +1,4 @@
-# 🚀 AI Engineer & Automation | Fullstack with React & Python
+# 🚀 AI Engineer & Senior Full-Stack Developer
 
 <p align="center">
   <img src="assets/banner-github.svg" alt="Jorge Sierra - Ingeniero de IA & Automatización, Full Stack Developer" style="max-width:100%;height:auto;" />
@@ -64,14 +64,12 @@ Ingeniero de software con más de 5 años construyendo sistemas backend escalabl
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| **[paga-diario](https://github.com/jorge-maikel-sierra/paga-diario)** — [demo](https://paga-diario.fly.dev) | Plataforma para gestión de préstamos diarios: clientes, cobros y pagos | Node.js · Prisma · PostgreSQL · Fly.io |
 | **[horebs-app](https://github.com/jorge-maikel-sierra/horebs-app)** — [demo](https://horebs-web.vercel.app) | Sitio full-stack de la Pizzería Horebs: API + Web + base de datos | NestJS · Next.js · Supabase · TypeScript |
-| **[netplan](https://github.com/jorge-maikel-sierra/netplan)** — [demo](https://netplan.vercel.app) | SaaS para planificar infraestructura de redes con algoritmos de árbol de expansión mínima, visualizado en mapa interactivo | React · FastAPI · Python · Supabase |
+| **[netplan](https://github.com/jorge-maikel-sierra/netplan)** | SaaS para planificar infraestructura de redes con algoritmos de árbol de expansión mínima, visualizado en mapa interactivo | React · FastAPI · Python · Supabase |
 | **[ai-support-automation-platform](https://github.com/jorge-maikel-sierra/ai-support-automation-platform)** | Plataforma de automatización de soporte al cliente con IA: clasificación de tickets, generación de respuestas y flujos automáticos | AI · Automation · LLM |
 | **[superlikers-ai-automation-challenge](https://github.com/jorge-maikel-sierra/superlikers-ai-automation-challenge)** | Chatbot de WhatsApp que lee tickets de compra con GPT-4o Vision y otorga puntos automáticamente | n8n · OpenAI · WhatsApp API |
 | **[factura-justa-api](https://github.com/jorge-maikel-sierra/factura-justa-api)** | API de facturación con autenticación por tokens, CI/CD y despliegue continuo en Fly.io | AdonisJS · TypeScript · MySQL |
-| **[gestion-de-inventarios](https://github.com/jorge-maikel-sierra/gestion-de-inventarios)** | MusicStore Pro: sistema de gestión de inventario para una tienda de instrumentos musicales | Node.js · Express · PostgreSQL |
-| **[messaging-app](https://github.com/jorge-maikel-sierra/messaging-app)** | Aplicación de mensajería en tiempo real full-stack | Node.js · Express · Prisma · PostgreSQL |
-| **[veterinaria](https://github.com/jorge-maikel-sierra/veterinaria)** | API REST para el backend de una clínica veterinaria | Laravel 11 · PHP |
 
 ---
 
@@ -118,7 +116,7 @@ Ingeniero de software con más de 5 años construyendo sistemas backend escalabl
 
 ## 🌐 Encuéntrame en la Web
 
-- 📝 [Blog Personal](http://jorgesierra.dev) - Comparto conocimiento y experiencias
+- 🌐 [Portafolio](https://jorge-sierra.dev) - Casos de estudio y contacto
 - 💼 [LinkedIn](https://www.linkedin.com/in/jorgemaikelsierra/) - Perfil profesional
 - 🐦 [Twitter](https://twitter.com/Jorge_Sierra_1) - Actualizaciones y networking
 - 📘 [Facebook](https://www.facebook.com/jorge.sierra.2022/) - Comunidad
@@ -131,7 +129,7 @@ Ingeniero de software con más de 5 años construyendo sistemas backend escalabl
 
 - 📧 Email: Disponible en mi [perfil](https://github.com/jorge-maikel-sierra)
 - 💬 LinkedIn: [jorgemaikelsierra](https://www.linkedin.com/in/jorgemaikelsierra/)
-- 🌐 Web: [jorgesierra.dev](http://jorgesierra.dev)
+- 🌐 Web: [jorge-sierra.dev](https://jorge-sierra.dev)
 
 ---
 
